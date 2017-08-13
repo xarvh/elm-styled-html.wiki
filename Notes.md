@@ -1,3 +1,19 @@
+* `andRuleset` is useless.
+Find an alternative, possibly following elm-css.
+Maybe "andChildrenWithRuleset", "andDescendantsWithRuleset"?
+
+
+* Class names can be Union types (what does elm-css do?)
+---> Use rtfeldman/elm-css-util:Css.Helpers.toCssIdentifier
+
+* Move StyledHtml.Css to StyledHtml?
+
+
+* Elm-Css bindings
+
+
+
+----------
 
 https://github.com/rtfeldman/elm-css/wiki/Long-Term-Goals
 
